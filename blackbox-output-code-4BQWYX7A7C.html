@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Choudhary Mobiles</title>
+    <style>
+        /* Simple CSS */
+        :root { --primary: #0056b3; --dark: #222; }
+        body { font-family: sans-serif; margin: 0; padding: 0; }
+        header { background: var(--primary); color: white; padding: 15px; text-align: center; }
+        .hero { background: #f4f4f4; padding: 50px 20px; text-align: center; }
+        .btn { background: var(--dark); color: white; padding: 10px 20px; display: inline-block; text-decoration: none; border-radius: 5px; }
+        .products { padding: 20px; }
+        .product-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+        .product { border: 1px solid #ddd; padding: 10px; text-align: center; border-radius: 8px; }
+        .price { color: var(--primary); font-weight: bold; }
+        .contact { background: #f9f9f9; padding: 20px; text-align: center; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>📱 Choudhary Mobiles</h1>
+        <p>Best Deals in Town</p>
+    </header>
+
+    <section class="hero">
+        <h2>Welcome to Choudhary Mobiles</h2>
+        <p>Shop latest phones & get expert repair services</p>
+        <a href="#contact" class="btn">Contact Us</a>
+    </section>
+
+    <section class="products">
+        <h2>📱 Our Products</h2>
+        <div class="product-grid">
+            <div class="product">
+                <h3>Samsung Galaxy</h3>
+                <p class="price">₹15,000 - ₹80,000</p>
+            </div>
+            <div class="product">
+                <h3>iPhone</h3>
+                <p class="price">₹60,000 - ₹1,50,000</p>
+            </div>
+            <div class="product">
+                <h3>Xiaomi/Redmi</h3>
+                <p class="price">₹8,000 - ₹25,000</p>
+            </div>
+            <div class="product">
+                <h3>Accessories</h3>
+                <p class="price">₹199 - ₹2,000</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" style="padding:20px;">
+        <h2>🔧 Our Services</h2>
+        <ul>
+            <li>✅ Screen Replacement</li>
+            <li>✅ Battery Change</li>
+            <li>✅ Software Repair</li>
+            <li>✅ Water Damage Repair</li>
+        </ul>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>📍 Contact Us</h2>
+        <p><strong>Address:</strong> [Your City, Your Area]</p>
+        <p><strong>Phone:</strong> +91 XXXXXXXXXX</p>
+        <p><strong>Hours:</strong> 10 AM - 8 PM</p>
+    </section>
+
+    <footer style="background: #222; color: white; text-align: center; padding: 10px;">
+        <p>&copy; 2024 Choudhary Mobiles</p>
+    </footer>
+</body>
+</html>
